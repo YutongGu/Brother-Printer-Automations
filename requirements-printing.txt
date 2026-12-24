@@ -1,0 +1,2 @@
+# Compatibility setup: install the package and dependencies from this directory.
+.

@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "brother-printer-automations"
+version = "0.1.0"
+description = "Print PNG labels on a Brother QL-800 using uncompressed raster commands"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "Pillow==13.0.0",
+    "reportlab==5.1.3",
+    "brother-ql==0.9.4",
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: MacOS",
+    "Topic :: Printing",
+]
+
+[project.scripts]
+print-labels = "brother_printer_automations.cli:main"
+
+[project.urls]
+Repository = "https://github.com/YutongGu/Brother-Printer-Automations"
+
+[tool.setuptools.packages.find]
+where = ["src"]
